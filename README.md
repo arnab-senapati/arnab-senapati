@@ -26,7 +26,7 @@
         <a href="https://linkedin.com/in/arnab-senapati" target="_blank">
           <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arnab-senapati" height="30" width="40" />
         </a>
-        <a href="https://instagram.com/arnabsenapati585" target="_blank">
+        <a href="https://www.instagram.com/arnab_senapti" target="_blank">
           <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="arnabsenapati585" height="30" width="40" />
         </a>
         <a href="https://www.leetcode.com/arnab_senapati25" target="_blank">

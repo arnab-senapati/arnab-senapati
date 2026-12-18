@@ -1,117 +1,98 @@
+<h1 align="center">Hi 👋, I'm Arnab Senapati</h1>
+<h3 align="center">A passionate frontend developer from India</h3>
 
-<div align="center">
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=arnab-senapati&label=Profile%20views&color=0e75b6&style=flat" alt="arnab-senapati" />
+</p>
+<table>
+  <tr>
+    <td>
+      <ul>
+        <li>🌱 I’m currently learning <strong>Web Development, DSA with C++</strong></li>
+        <li>📫 How to reach me: <strong>arnabsenapati573@gmail.com</strong></li>
+        <li>⚡ Fun fact: <strong>I am funny 😅</strong></li>
+      </ul>
+    </td>
+    <td>
+      <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2ZteTd6dTJnZ3VvdXh4bXlsejUzZGE5N2w2OTJidG15MXZsbGI1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/odTTszSU3M3pb5I9eW/giphy.gif" alt="Coding" width="400">
+    </td>
+  </tr>
+</table>
 
-# Hey, I'm Arnab Senapati 👋
+ <table>
+    <td valign="top">
+      <h3 align="center">Connect with me</h3>
+      <p align="right">
+        <a href="https://linkedin.com/in/arnab-senapati" target="_blank">
+          <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arnab-senapati" height="30" width="40" />
+        </a>
+        <a href="https://www.instagram.com/arnab_senapti" target="_blank">
+          <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="arnabsenapati585" height="30" width="40" />
+        </a>
+        <a href="https://www.leetcode.com/arnab_senapati25" target="_blank">
+          <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="arnab_senapati25" height="30" width="40" />
+        </a>
+      </p>
+    </td>
+    <td valign="top">
+      <h3 align="center">Languages and Tools</h3>
+      <p align="right">
+        <a href="https://www.cprogramming.com/" target="_blank">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/> 
+        </a> 
+        <a href="https://www.w3schools.com/cpp/" target="_blank">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/> 
+        </a> 
+        <a href="https://www.w3schools.com/css/" target="_blank">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/> 
+        </a> 
+        <a href="https://www.w3.org/html/" target="_blank">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/> 
+        </a> 
+        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/> 
+        </a> 
+        <a href="https://www.python.org" target="_blank">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/> 
+        </a> 
+        <a href="https://reactjs.org/" target="_blank">
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40" height="40"/> 
+        </a> 
+        <a href="https://tailwindcss.com/" target="_blank">
+          <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40"/> 
+        </a> 
+      </p>
+    </td>
+</table>
 
-### Full-Stack Developer | Co-founder & CEO at ULMIND
+  </tr>
+</table>
+<h3 align="center">GitHub Stats</h3>
 
-**Building practical digital experiences through code.**
-
-<p>
-  <a href="https://ulmind.com" target="_blank">
-    <img src="https://img.shields.io/badge/Website-ULMIND-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/>
-  </a>
-  <a href="https://linkedin.com/in/arnab-senapati" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:arnabsenapati573@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs?username=arnab-senapati&layout=compact&theme=dark" 
+    height="160"
+    alt="Top Languages"
+  />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=arnab-senapati&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" alt="Profile Views"/>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm an IT graduate and Full-Stack Developer from India, passionate about building useful, scalable, and user-friendly digital products.
-
-- 🎓 B.Tech in Information Technology, Haldia Institute of Technology.
-- 🚀 Co-founder & CEO at [ULMIND](https://ulmind.com).
-- 💻 Building responsive websites, web applications, APIs, and admin dashboards.
-- 🌱 Currently improving my skills in **Full-Stack Development, TypeScript, and DSA with C++**.
-- 🧠 Interested in software architecture, problem-solving, and practical AI-powered solutions.
-- ⚡ Fun fact: I enjoy coding, learning new things, and making people laugh!
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" alt="Frontend Technologies"/>
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=arnab-senapati&show_icons=true&theme=dark" 
+    height="160"
+    alt="GitHub Stats"
+  />
 </p>
 
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Backend Technologies"/>
+<p align="center">
+  <img 
+    src="https://github-readme-streak-stats.herokuapp.com/?user=arnab-senapati&theme=dark" 
+    height="160"
+    alt="GitHub Streak"
+  />
 </p>
 
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,postman,vscode" alt="Databases and Tools"/>
-</p>
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript" alt="Programming Languages"/>
-</p>
 
----
 
-## 🚀 Selected Work
-
-Some projects and platforms I've been involved in:
-
-| Project | Description | Link |
-|:---|:---|:---|
-| **Home Healthcare** | Healthcare service booking and management platform | [Live Demo](https://homehealthcare.ulmind.store) |
-| **OneBasket** | E-commerce platform | [Live Demo](https://onebasket.ulmind.store) |
-| **PropertyKingPro** | Real estate platform | [Visit Website](https://propertykingpro.com) |
-| **Haldia Cloud Kitchen** | Restaurant and food business website | [Visit Website](https://haldiacloudkitchen.in) |
-
----
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="https://linkedin.com/in/arnab-senapati" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Arnab%20Senapati-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/arnab_senapti" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.leetcode.com/arnab_senapati25" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="mailto:arnabsenapati573@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=arnab-senapati&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnab-senapati&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=arnab-senapati&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Code. Learn. Build. Repeat."
-
-**Thanks for visiting my profile! Let's connect and build something meaningful.**
-
-</div>
